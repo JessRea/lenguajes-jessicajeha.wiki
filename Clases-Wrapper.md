@@ -1,6 +1,6 @@
 # Las wrapper classes  de Java sirven para 2 propósitos primarios:
 
-Proveen un mecanismo de “envolver” valores primitivos en un objeto para que estos primitivos puedan ser incluidos en actividades que estén reservadas para objetos como ser a!adidas a"ollectiones o ser retornadas desde un método con un valor de retorno que sea un objeto#
+Proveen un mecanismo de “envolver” valores primitivos en un objeto para que estos primitivos puedan ser incluidos en actividades que estén reservadas para objetos, como ser añadidas a Collectiones, o ser retornadas desde un método con un valor de retorno que sea un objeto
 
 Proveer un surtido de funciones de utilidad a los primitivos La mayoria de estas funciones están relacionadas con varias conversiones: convertir primitivos desde o de un objeto String, y convertir  primitivos y objetos String a una base diferente, como binario, octal y hexadecimal
 
